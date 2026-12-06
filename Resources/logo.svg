@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#fb923c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Saturation: weich gesättigte Welle (abgerundete Kuppen) -->
+    <path d="M48 128 C56 92 68 80 88 80 C108 80 116 96 128 128 C140 160 148 176 168 176 C188 176 200 164 208 128"/>
+  </g>
+</svg>
